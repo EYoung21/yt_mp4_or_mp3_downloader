@@ -1,0 +1,17 @@
+# Downloaded media
+*.mp3
+*.mp4
+*.webm
+*.m4a
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Temp files
+*.txt
+!requirements.txt
